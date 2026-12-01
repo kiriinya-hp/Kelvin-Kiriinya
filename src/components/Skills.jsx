@@ -25,7 +25,7 @@ export const Skills = () => {
             Core Competencies
           </div>
           <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight">
-            Technical skils
+            Technical skills
           </h2>
           <p className="text-slate-400 text-sm sm:text-base max-w-xl mt-3">
             Languages, libraries, databases, and network architectures I leverage to deliver solutions.
