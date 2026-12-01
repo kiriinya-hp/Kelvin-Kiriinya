@@ -16,9 +16,9 @@ export const portfolioData = {
     profileImage: "/kelvin.jpeg",
   },
   stats: [
-    { label: "Completed Projects", value: "120+", highlight: true },
+    { label: "Completed Projects", value: "20+", highlight: true },
     { label: "Client Satisfaction", value: "95%" },
-    { label: "Years Experience", value: "2+" },
+    { label: "Years Experience", value: "1+" },
     { label: "Code Quality", value: "100%" }
   ],
   skillsByCategory: [
